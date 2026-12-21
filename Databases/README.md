@@ -1,4 +1,4 @@
-<img src="../.github/art/databases.svg" width="100%" alt="Databases · ITMO">
+<p align="center"><img src="../.github/art/databases.svg" width="100%" alt="Databases · ITMO"></p>
 
 Follow two threads through the labs. The first builds a model of people, actions and objects. The second asks how PostgreSQL answers a query.
 

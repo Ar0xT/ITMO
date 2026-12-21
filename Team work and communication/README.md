@@ -1,4 +1,4 @@
-<img src="../.github/art/team.svg" width="100%" alt="Teamwork and Communication · ITMO">
+<p align="center"><img src="../.github/art/team.svg" width="100%" alt="Teamwork and Communication · ITMO"></p>
 
 A workbook on roles, feedback, negotiation and group discussion. Use the printed page numbers below to jump to a specific exercise.
 

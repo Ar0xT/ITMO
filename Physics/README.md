@@ -1,4 +1,4 @@
-<img src="../.github/art/physics.svg" width="100%" alt="Physics · ITMO">
+<p align="center"><img src="../.github/art/physics.svg" width="100%" alt="Physics · ITMO"></p>
 
 Three mechanics experiments cover acceleration, impact and damping. Each guide links to the original measurement report.
 

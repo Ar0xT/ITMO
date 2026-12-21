@@ -81,11 +81,11 @@ nohup ./standalone.sh -b 0.0.0.0 > ~/wildfly.log 2>&1 &
 | Piece | Why it's there |
 |---|---|
 | `standalone.sh` | the standalone mode the lab asks for |
-| `-b 0.0.0.0` | opens the http listener to every IP, which the lab also asks for |
+| `-b 0.0.0.0` | binds the HTTP listener to all interfaces on the lab host |
 | `nohup` and `&` | WildFly keeps running after you log out |
 | `> ~/wildfly.log` | everything WildFly prints goes into that file |
 
-Then watch the log until a line with `started in` shows up.
+Watch the log for `started in`. Press Ctrl+C to leave the log viewer.
 
 ```bash
 tail -f ~/wildfly.log
@@ -110,13 +110,13 @@ To update the app later, just copy a new war over the old one and WildFly redepl
 
 ### 6. Open it
 
-The easiest way to reach it from home is an SSH tunnel. Leave this running in its own terminal
+Leave an SSH tunnel running in its own terminal.
 
 ```bash
 ssh -p 2222 -L 9000:localhost:PORTBASE sXXXXXX@se.ifmo.ru
 ```
 
-and open **http://localhost:9000/lab3/** in your browser. Port 9000 can be replaced by any free port you pick.
+Open `http://localhost:9000/lab3/` in your browser. Port 9000 can be replaced by any free port you pick.
 
 ## References
 

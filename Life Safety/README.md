@@ -1,4 +1,4 @@
-<img src="../.github/art/safety.svg" width="100%" alt="Life Safety · ITMO">
+<p align="center"><img src="../.github/art/safety.svg" width="100%" alt="Life Safety · ITMO"></p>
 
 Six assignments document personal observations, planning exercises and case studies. The reports describe the circumstances of the coursework.
 

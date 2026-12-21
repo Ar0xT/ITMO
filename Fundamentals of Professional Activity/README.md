@@ -1,4 +1,4 @@
-<img src="../.github/art/foundations.svg" width="100%" alt="Fundamentals of Professional Activity · ITMO">
+<p align="center"><img src="../.github/art/foundations.svg" width="100%" alt="Fundamentals of Professional Activity · ITMO"></p>
 
 Start with Unix permissions, then follow a teaching processor from individual instructions to device interrupts and a custom microprogram.
 

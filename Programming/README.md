@@ -1,4 +1,4 @@
-<img src="../.github/art/programming.svg" width="100%" alt="Programming · ITMO">
+<p align="center"><img src="../.github/art/programming.svg" width="100%" alt="Programming · ITMO"></p>
 
 Follow one Java project through four versions. A collection stored in XML becomes a TCP service, gains accounts and PostgreSQL storage, then gets a JavaFX interface.
 

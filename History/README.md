@@ -1,4 +1,4 @@
-<img src="../.github/art/history.svg" width="100%" alt="History · ITMO">
+<p align="center"><img src="../.github/art/history.svg" width="100%" alt="History · ITMO"></p>
 
 How does the source change the story? The assignments use a newspaper and visual depictions of Stepan Razin. The essays examine two museums in Saint Petersburg.
 

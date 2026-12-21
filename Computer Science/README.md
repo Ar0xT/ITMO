@@ -1,4 +1,4 @@
-<img src="../.github/art/cs.svg" width="100%" alt="Computer Science · ITMO">
+<p align="center"><img src="../.github/art/cs.svg" width="100%" alt="Computer Science · ITMO"></p>
 
 The common theme is representation. The same information can appear as digits, parity bits, a binary record, a worksheet or a printed page.
 

@@ -1,4 +1,4 @@
-<img src="../.github/art/architecture.svg" width="100%" alt="Computer Architecture · ITMO">
+<p align="center"><img src="../.github/art/architecture.svg" width="100%" alt="Computer Architecture · ITMO"></p>
 
 Trace a longword addition through a microcoded M68K datapath. The drawing and control table live in a dedicated repository.
 
