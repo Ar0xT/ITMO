@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="374" viewBox="0 0 640 374" id="still" role="img" aria-labelledby="name desc">
+<title id="name">Point in Area</title><desc id="desc">Open project guide</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1">
+<stop offset="0" stop-color="#08112b"/>
+<stop offset="0.5" stop-color="#281734"/>
+<stop offset="1" stop-color="#060d22"/>
+</linearGradient>
+<radialGradient id="radiance">
+<stop offset="0" stop-color="#E0528F" stop-opacity=".92"/>
+<stop offset="0.5" stop-color="#E0528F" stop-opacity=".46"/>
+<stop offset="1" stop-color="#E0528F" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="metal">
+<stop offset="0" stop-color="#0B1532"/>
+<stop offset="0.2" stop-color="#E0528F"/>
+<stop offset="0.4" stop-color="#FFBB94"/>
+<stop offset="0.6" stop-color="#374a76"/>
+<stop offset="0.8" stop-color="#0e1749"/>
+<stop offset="1" stop-color="#E0528F"/>
+</linearGradient>
+<linearGradient id="top" x2="1" y2="1">
+<stop offset="0" stop-color="#192849"/>
+<stop offset="0.5" stop-color="#281734"/>
+<stop offset="1" stop-color="#0a1028"/>
+</linearGradient>
+<linearGradient id="accent" x2="0" y2="1">
+<stop offset="0" stop-color="#FFBB94"/>
+<stop offset="1" stop-color="#E0528F"/>
+</linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#85cdfe" opacity=".21"/></pattern>
+</defs>
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes dim{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes lift{0%,100%{transform:translateY(3px)}50%{transform:translateY(-7px)}}
+.spin{animation:spin 14s linear infinite}
+.lift{animation:lift 5s ease-in-out infinite}
+.dim{animation:dim 3s ease-in-out infinite}
+svg:target *{animation:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="640" height="374" fill="url(#sky)"/>
+<rect x="0" y="0" width="640" height="374" fill="url(#grid)"/>
+<g transform="translate(320 130)">
+<ellipse cx="0" cy="0" rx="331" ry="206" fill="url(#radiance)"/>
+<g transform="translate(-183 -27)">
+<path d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(-251 -74)">
+<path d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(-149 8)">
+<path d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(-167 32)">
+<path d="M0 -11 Q1 -1 11 0 Q1 1 0 11 Q-1 1 -11 0 Q-1 -1 0 -11Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(-265 -7)">
+<path d="M0 -11 Q1 -1 11 0 Q1 1 0 11 Q-1 1 -11 0 Q-1 -1 0 -11Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(265 84)">
+<path d="M0 -4 Q1 -1 4 0 Q1 1 0 4 Q-1 1 -4 0 Q-1 -1 0 -4Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(168 -64)">
+<path d="M0 -11 Q1 -1 11 0 Q1 1 0 11 Q-1 1 -11 0 Q-1 -1 0 -11Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(-147 91)">
+<path d="M0 -4 Q1 -1 4 0 Q1 1 0 4 Q-1 1 -4 0 Q-1 -1 0 -4Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(-237 3)">
+<path d="M0 -4 Q1 -1 4 0 Q1 1 0 4 Q-1 1 -4 0 Q-1 -1 0 -4Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="translate(154 6)">
+<path d="M0 -11 Q1 -1 11 0 Q1 1 0 11 Q-1 1 -11 0 Q-1 -1 0 -11Z" fill="#FFBB94" opacity="0.74"/>
+</g>
+<g transform="matrix(1.05 .43 -.7 .67 1 4)">
+<path d="M-151 -135 151 -135" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-135 151 -135 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -120 151 -120" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-120 151 -120 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -105 151 -105" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-105 151 -105 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -90 151 -90" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-90 151 -90 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -75 151 -75" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-75 151 -75 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -60 151 -60" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-60 151 -60 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -45 151 -45" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-45 151 -45 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -30 151 -30" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-30 151 -30 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 -15 151 -15" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-15 151 -15 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 0 151 0" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M0 151 0 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 15 151 15" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M15 151 15 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 30 151 30" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M30 151 30 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 45 151 45" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M45 151 45 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 60 151 60" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M60 151 60 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 75 151 75" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M75 151 75 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 90 151 90" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M90 151 90 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 105 151 105" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M105 151 105 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 120 151 120" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M120 151 120 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-151 135 151 135" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M135 151 135 -151" fill="none" stroke="#db9fcb" opacity="0.26"/>
+<path d="M-164 0H164M0-143V143" fill="none" stroke="#fbeaff" stroke-width="2.4"/>
+<g transform="translate(0 1)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -1)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -3)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -5)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -7)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -9)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -11)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -13)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="#431343" stroke="#df4c8f" stroke-width="3"/>
+</g>
+<g transform="translate(0 -15)">
+<path d="M-52 0L0-104H104V0H52A52 52 0 0 1 0 52V0Z" fill="url(#accent)" stroke="#ffb68e" stroke-width="3"/>
+</g>
+</g>
+<path d="M80 -75 80 -7" fill="none" stroke="#fff" stroke-width="2.5"/>
+<ellipse cx="80" cy="-7" rx="31" ry="14" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="80" cy="-75" r="11" fill="#ffffff"/>
+<g class="dim">
+<circle cx="80" cy="-75" r="24" fill="none" stroke="#fff" stroke-width="3"/>
+</g>
+</g>
+<text x="320" y="323" fill="#f8fbff" font-family="Arial,Helvetica,sans-serif" font-size="51" letter-spacing="-0.8" font-weight="700" text-anchor="middle">Point in Area</text>
+<path d="M563 70l32 -32m-28 0h28v28" fill="none" stroke="#FFBB94" stroke-width="5"/>
+</svg>
