@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1536" height="432" viewBox="0 0 1536 432" id="still" role="img" aria-labelledby="name desc">
+<title id="name">Three variants, one point</title><desc id="desc">Point at minus one half, minus one with R equal to two. Lab 2 counts its diagonal as inside.</desc>
+<style>
+@keyframes pulse{0%{r:9px;opacity:.8}90%,100%{r:33px;opacity:0}}
+.ping{animation:pulse 3.9s infinite}
+svg:target *{animation:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#7096dc" opacity=".21"/></pattern>
+<linearGradient id="in" x2="0" y2="1">
+<stop offset="0" stop-color="#369f91"/>
+<stop offset="1" stop-color="#106476"/>
+</linearGradient>
+<linearGradient id="out" x2="0" y2="1">
+<stop offset="0" stop-color="#544ca2"/>
+<stop offset="1" stop-color="#3a3780"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1536" height="432" fill="#08132d"/>
+<rect x="0" y="0" width="1536" height="432" fill="url(#grid)"/>
+<g transform="translate(256 187)">
+<path d="M-120 -140V140M-140 -120H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-90 -140V140M-140 -90H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-60 -140V140M-140 -60H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-30 -140V140M-140 -30H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M0 -140V140M-140 0H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M30 -140V140M-140 30H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M60 -140V140M-140 60H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M90 -140V140M-140 90H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M120 -140V140M-140 120H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M0 0V-120A120 120 0 0 1 120 0H60V120H0V60L-60 0Z" fill="url(#out)" stroke="#bbb2ff" stroke-width="3"/>
+<path d="M-161 0H161M0-157V157M151 -6l10 6-10 6M-6-147l6-10 6 10" fill="none" stroke="#cedbf5" stroke-width="2.4"/>
+<path d="M-120-5v10M-5 -120h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M-60-5v10M-5 -60h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M60-5v10M-5 60h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M120-5v10M-5 120h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<text x="111" y="29" fill="#fff" font-family="Consolas,monospace" font-size="22" letter-spacing="0" font-weight="600" >R</text>
+<text x="11" y="-116" fill="#fff" font-family="Consolas,monospace" font-size="22" letter-spacing="0" font-weight="600" >R</text>
+<circle cx="-30" cy="60" r="10" fill="#fff" stroke="#091230" stroke-width="3"/>
+<circle cx="-30" cy="60" r="18" fill="none" stroke="#ffe295" stroke-width="3" opacity="0.75" class="ping" style="animation-delay:-3.9000000000000004s"/>
+<text x="-146" y="205" fill="#dbe6ff" font-family="Consolas,monospace" font-size="32" letter-spacing="2" font-weight="600" >LAB 01</text>
+<text x="50" y="205" fill="#ffa688" font-family="Consolas,monospace" font-size="32" letter-spacing="2" font-weight="600" >MISS</text>
+</g>
+<rect x="512" y="55" width="2" height="322" fill="#2d4261"/>
+<g transform="translate(768 187)">
+<path d="M-120 -140V140M-140 -120H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-90 -140V140M-140 -90H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-60 -140V140M-140 -60H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-30 -140V140M-140 -30H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M0 -140V140M-140 0H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M30 -140V140M-140 30H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M60 -140V140M-140 60H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M90 -140V140M-140 90H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M120 -140V140M-140 120H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M0 0V-120H120V0H60A60 60 0 0 1 0 60V120L-60 0Z" fill="url(#in)" stroke="#6dfdec" stroke-width="3"/>
+<path d="M-161 0H161M0-157V157M151 -6l10 6-10 6M-6-147l6-10 6 10" fill="none" stroke="#cedbf5" stroke-width="2.4"/>
+<path d="M-120-5v10M-5 -120h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M-60-5v10M-5 -60h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M60-5v10M-5 60h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M120-5v10M-5 120h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<text x="111" y="29" fill="#fff" font-family="Consolas,monospace" font-size="22" letter-spacing="0" font-weight="600" >R</text>
+<text x="11" y="-116" fill="#fff" font-family="Consolas,monospace" font-size="22" letter-spacing="0" font-weight="600" >R</text>
+<circle cx="-30" cy="60" r="10" fill="#fff" stroke="#091230" stroke-width="3"/>
+<circle cx="-30" cy="60" r="18" fill="none" stroke="#ffe295" stroke-width="3" opacity="0.75" class="ping" style="animation-delay:-2.6s"/>
+<text x="-146" y="205" fill="#dbe6ff" font-family="Consolas,monospace" font-size="32" letter-spacing="2" font-weight="600" >LAB 02</text>
+<text x="50" y="205" fill="#73ffe1" font-family="Consolas,monospace" font-size="32" letter-spacing="2" font-weight="600" >HIT</text>
+</g>
+<rect x="1024" y="55" width="2" height="322" fill="#2d4261"/>
+<g transform="translate(1280 187)">
+<path d="M-120 -140V140M-140 -120H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-90 -140V140M-140 -90H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-60 -140V140M-140 -60H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M-30 -140V140M-140 -30H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M0 -140V140M-140 0H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M30 -140V140M-140 30H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M60 -140V140M-140 60H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M90 -140V140M-140 90H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M120 -140V140M-140 120H140" fill="none" stroke="#203251" stroke-width="1.5"/>
+<path d="M0 0H60A60 60 0 0 1 0 60ZM0 0H120V-120H0ZM0 0V-120L-60 0Z" fill="url(#out)" stroke="#bbb2ff" stroke-width="3"/>
+<path d="M-161 0H161M0-157V157M151 -6l10 6-10 6M-6-147l6-10 6 10" fill="none" stroke="#cedbf5" stroke-width="2.4"/>
+<path d="M-120-5v10M-5 -120h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M-60-5v10M-5 -60h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M60-5v10M-5 60h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M120-5v10M-5 120h10" fill="none" stroke="#fff" stroke-width="2.5"/>
+<text x="111" y="29" fill="#fff" font-family="Consolas,monospace" font-size="22" letter-spacing="0" font-weight="600" >R</text>
+<text x="11" y="-116" fill="#fff" font-family="Consolas,monospace" font-size="22" letter-spacing="0" font-weight="600" >R</text>
+<circle cx="-30" cy="60" r="10" fill="#fff" stroke="#091230" stroke-width="3"/>
+<circle cx="-30" cy="60" r="18" fill="none" stroke="#ffe295" stroke-width="3" opacity="0.75" class="ping" style="animation-delay:-1.3s"/>
+<text x="-146" y="205" fill="#dbe6ff" font-family="Consolas,monospace" font-size="32" letter-spacing="2" font-weight="600" >LAB 03</text>
+<text x="50" y="205" fill="#ffa688" font-family="Consolas,monospace" font-size="32" letter-spacing="2" font-weight="600" >MISS</text>
+</g>
+</svg>
