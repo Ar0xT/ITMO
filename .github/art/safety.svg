@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="252" viewBox="0 0 1680 252" id="still" role="img" aria-labelledby="name desc">
+<title id="name">Life Safety</title><desc id="desc">ITMO · Course 09</desc>
+<defs>
+<linearGradient id="sky">
+<stop offset="0" stop-color="#050e23"/>
+<stop offset="0.5" stop-color="#0e1e44"/>
+<stop offset="1" stop-color="#171637"/>
+</linearGradient>
+<radialGradient id="lamp">
+<stop offset="0" stop-color="#0D9A93" stop-opacity=".53"/>
+<stop offset="1" stop-color="#0D9A93" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wire">
+<stop offset="0" stop-color="#0D9A93" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#7AFFCD"/>
+<stop offset="1" stop-color="#0D9A93" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#93b7f2" opacity=".21"/></pattern>
+</defs>
+<rect x="0" y="0" width="1680" height="252" fill="url(#sky)"/>
+<rect x="0" y="0" width="1680" height="252" fill="url(#grid)"/>
+<ellipse cx="1400" cy="126" rx="437" ry="300" fill="url(#lamp)"/>
+<g transform="translate(1396 126)">
+<circle cx="0" cy="0" r="125" fill="none" stroke="#7AFFCD" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="168" fill="none" stroke="#7AFFCD" stroke-width="1.4" opacity="0.28" stroke-dasharray="3 8"/>
+<circle cx="0" cy="0" r="218" fill="none" stroke="#7AFFCD" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="285" fill="none" stroke="#7AFFCD" stroke-width="1.4" opacity="0.28"/>
+<g transform="translate(207 -88)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#7AFFCD"/>
+</g>
+<circle cx="317" cy="63" r="1.1" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="343" cy="88" r="1.8" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="211" cy="-73" r="1.6" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="303" cy="80" r="2" fill="#7AFFCD" opacity="0.74"/>
+<g transform="translate(-184 -40)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#7AFFCD"/>
+</g>
+<circle cx="236" cy="96" r="2.2" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-268" cy="-73" r="1.7" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-228" cy="52" r="1.4" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="317" cy="-9" r="1" fill="#7AFFCD" opacity="0.74"/>
+<g transform="translate(-196 59)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#7AFFCD"/>
+</g>
+<circle cx="220" cy="-19" r="2.5" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-245" cy="-67" r="1.4" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-205" cy="37" r="2.3" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="238" cy="57" r="1.6" fill="#7AFFCD" opacity="0.74"/>
+<g transform="translate(320 72)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#7AFFCD"/>
+</g>
+<circle cx="-176" cy="-87" r="1.7" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-222" cy="-51" r="1.7" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-271" cy="84" r="1.5" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-182" cy="-53" r="2.3" fill="#7AFFCD" opacity="0.74"/>
+<g transform="translate(185 110)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#7AFFCD"/>
+</g>
+<circle cx="272" cy="-110" r="2.5" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="295" cy="2" r="2.4" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-295" cy="-32" r="1.7" fill="#7AFFCD" opacity="0.74"/>
+<circle cx="-174" cy="110" r="2" fill="#7AFFCD" opacity="0.74"/>
+<path d="M0-92 Q30-71 85-65Q85 54 0 93Q-85 54-85-65Q-30-71 0-92Z" fill="#0a3446" stroke="#7AFFCD" stroke-width="4"/>
+<path d="M-153 0 -45 0 -31 -22 -12 33 15 -41 36 0 153 0" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="-153" cy="0" r="9" fill="#0c1932" stroke="#7AFFCD" stroke-width="2"/>
+<circle cx="-153" cy="0" r="3.2" fill="#ffffff"/>
+<circle cx="153" cy="0" r="9" fill="#0c1932" stroke="#7AFFCD" stroke-width="2"/>
+<circle cx="153" cy="0" r="3.2" fill="#ffffff"/>
+</g>
+<rect x="0" y="0" width="10" height="252" fill="#7AFFCD"/>
+<text x="69" y="75" fill="#7AFFCD" font-family="Consolas,monospace" font-size="27" letter-spacing="2.3" font-weight="700" xml:space="preserve">ITMO   /   09   /   SCIENCE &amp; SOCIETY</text>
+<text x="65" y="178" fill="#f8faff" font-family="Arial,Helvetica,sans-serif" font-size="78" letter-spacing="-0.7" font-weight="700" >Life Safety</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="252" viewBox="0 0 1680 252" id="still" role="img" aria-labelledby="name desc">
+<title id="name">Physics</title><desc id="desc">ITMO · Course 07</desc>
+<defs>
+<linearGradient id="sky">
+<stop offset="0" stop-color="#050e23"/>
+<stop offset="0.5" stop-color="#0e1e44"/>
+<stop offset="1" stop-color="#171637"/>
+</linearGradient>
+<radialGradient id="lamp">
+<stop offset="0" stop-color="#DD6F38" stop-opacity=".53"/>
+<stop offset="1" stop-color="#DD6F38" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wire">
+<stop offset="0" stop-color="#DD6F38" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#FFDB82"/>
+<stop offset="1" stop-color="#DD6F38" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#93b7f2" opacity=".21"/></pattern>
+</defs>
+<rect x="0" y="0" width="1680" height="252" fill="url(#sky)"/>
+<rect x="0" y="0" width="1680" height="252" fill="url(#grid)"/>
+<ellipse cx="1400" cy="126" rx="437" ry="300" fill="url(#lamp)"/>
+<g transform="translate(1396 126)">
+<circle cx="0" cy="0" r="125" fill="none" stroke="#FFDB82" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="168" fill="none" stroke="#FFDB82" stroke-width="1.4" opacity="0.28" stroke-dasharray="3 8"/>
+<circle cx="0" cy="0" r="218" fill="none" stroke="#FFDB82" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="285" fill="none" stroke="#FFDB82" stroke-width="1.4" opacity="0.28"/>
+<g transform="translate(-333 -34)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFDB82"/>
+</g>
+<circle cx="213" cy="112" r="2.1" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-248" cy="20" r="2.1" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-171" cy="41" r="2.3" fill="#FFDB82" opacity="0.74"/>
+<circle cx="253" cy="-48" r="1.9" fill="#FFDB82" opacity="0.74"/>
+<g transform="translate(269 53)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFDB82"/>
+</g>
+<circle cx="-200" cy="-1" r="1.5" fill="#FFDB82" opacity="0.74"/>
+<circle cx="340" cy="-85" r="1.7" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-253" cy="80" r="1.6" fill="#FFDB82" opacity="0.74"/>
+<circle cx="207" cy="-42" r="1.6" fill="#FFDB82" opacity="0.74"/>
+<g transform="translate(261 -70)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFDB82"/>
+</g>
+<circle cx="-232" cy="31" r="1.7" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-260" cy="-60" r="1.8" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-310" cy="77" r="1.5" fill="#FFDB82" opacity="0.74"/>
+<circle cx="220" cy="24" r="2.2" fill="#FFDB82" opacity="0.74"/>
+<g transform="translate(-299 114)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFDB82"/>
+</g>
+<circle cx="230" cy="-10" r="1.1" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-284" cy="-112" r="2" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-174" cy="5" r="1.7" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-218" cy="-77" r="2.1" fill="#FFDB82" opacity="0.74"/>
+<g transform="translate(319 43)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFDB82"/>
+</g>
+<circle cx="177" cy="-5" r="2.2" fill="#FFDB82" opacity="0.74"/>
+<circle cx="201" cy="-56" r="1.5" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-336" cy="33" r="1.1" fill="#FFDB82" opacity="0.74"/>
+<circle cx="-174" cy="32" r="2.3" fill="#FFDB82" opacity="0.74"/>
+<g transform="rotate(-38)">
+<ellipse cx="0" cy="0" rx="130" ry="38" fill="none" stroke="#FFDB82" stroke-width="2.7"/>
+<circle cx="130" cy="0" r="9" fill="#0c1932" stroke="#FFDB82" stroke-width="2"/>
+<circle cx="130" cy="0" r="3.2" fill="#ffffff"/>
+</g>
+<g transform="rotate(0)">
+<ellipse cx="0" cy="0" rx="130" ry="38" fill="none" stroke="#FFDB82" stroke-width="2.7"/>
+<circle cx="130" cy="0" r="9" fill="#0c1932" stroke="#FFDB82" stroke-width="2"/>
+<circle cx="130" cy="0" r="3.2" fill="#ffffff"/>
+</g>
+<g transform="rotate(38)">
+<ellipse cx="0" cy="0" rx="130" ry="38" fill="none" stroke="#FFDB82" stroke-width="2.7"/>
+<circle cx="130" cy="0" r="9" fill="#0c1932" stroke="#FFDB82" stroke-width="2"/>
+<circle cx="130" cy="0" r="3.2" fill="#ffffff"/>
+</g>
+<circle cx="0" cy="0" r="18" fill="#FFDB82"/>
+<circle cx="0" cy="0" r="10" fill="#fff"/>
+</g>
+<rect x="0" y="0" width="10" height="252" fill="#FFDB82"/>
+<text x="69" y="75" fill="#FFDB82" font-family="Consolas,monospace" font-size="27" letter-spacing="2.3" font-weight="700" xml:space="preserve">ITMO   /   07   /   SCIENCE &amp; SOCIETY</text>
+<text x="65" y="178" fill="#f8faff" font-family="Arial,Helvetica,sans-serif" font-size="78" letter-spacing="-0.7" font-weight="700" >Physics</text>
+</svg>

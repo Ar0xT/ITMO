@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="252" viewBox="0 0 1680 252" id="still" role="img" aria-labelledby="name desc">
+<title id="name">Computer Architecture</title><desc id="desc">ITMO · Course 04</desc>
+<defs>
+<linearGradient id="sky">
+<stop offset="0" stop-color="#050e23"/>
+<stop offset="0.5" stop-color="#0e1e44"/>
+<stop offset="1" stop-color="#171637"/>
+</linearGradient>
+<radialGradient id="lamp">
+<stop offset="0" stop-color="#ED6059" stop-opacity=".53"/>
+<stop offset="1" stop-color="#ED6059" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wire">
+<stop offset="0" stop-color="#ED6059" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#FFAA61"/>
+<stop offset="1" stop-color="#ED6059" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#93b7f2" opacity=".21"/></pattern>
+</defs>
+<rect x="0" y="0" width="1680" height="252" fill="url(#sky)"/>
+<rect x="0" y="0" width="1680" height="252" fill="url(#grid)"/>
+<ellipse cx="1400" cy="126" rx="437" ry="300" fill="url(#lamp)"/>
+<g transform="translate(1396 126)">
+<circle cx="0" cy="0" r="125" fill="none" stroke="#FFAA61" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="168" fill="none" stroke="#FFAA61" stroke-width="1.4" opacity="0.28" stroke-dasharray="3 8"/>
+<circle cx="0" cy="0" r="218" fill="none" stroke="#FFAA61" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="285" fill="none" stroke="#FFAA61" stroke-width="1.4" opacity="0.28"/>
+<g transform="translate(200 -49)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFAA61"/>
+</g>
+<circle cx="290" cy="-9" r="1.5" fill="#FFAA61" opacity="0.74"/>
+<circle cx="-256" cy="32" r="2.2" fill="#FFAA61" opacity="0.74"/>
+<circle cx="272" cy="-76" r="1.2" fill="#FFAA61" opacity="0.74"/>
+<circle cx="-173" cy="-31" r="1" fill="#FFAA61" opacity="0.74"/>
+<g transform="translate(-255 -113)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFAA61"/>
+</g>
+<circle cx="334" cy="50" r="1.4" fill="#FFAA61" opacity="0.74"/>
+<circle cx="324" cy="-86" r="2" fill="#FFAA61" opacity="0.74"/>
+<circle cx="285" cy="-40" r="2" fill="#FFAA61" opacity="0.74"/>
+<circle cx="236" cy="102" r="1.8" fill="#FFAA61" opacity="0.74"/>
+<g transform="translate(190 102)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFAA61"/>
+</g>
+<circle cx="259" cy="-92" r="2.6" fill="#FFAA61" opacity="0.74"/>
+<circle cx="-212" cy="89" r="1.8" fill="#FFAA61" opacity="0.74"/>
+<circle cx="-262" cy="-71" r="1.2" fill="#FFAA61" opacity="0.74"/>
+<circle cx="308" cy="-26" r="2.1" fill="#FFAA61" opacity="0.74"/>
+<g transform="translate(225 -5)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFAA61"/>
+</g>
+<circle cx="215" cy="-37" r="1.2" fill="#FFAA61" opacity="0.74"/>
+<circle cx="215" cy="61" r="2" fill="#FFAA61" opacity="0.74"/>
+<circle cx="311" cy="36" r="1.6" fill="#FFAA61" opacity="0.74"/>
+<circle cx="-219" cy="108" r="1.4" fill="#FFAA61" opacity="0.74"/>
+<g transform="translate(-272 97)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFAA61"/>
+</g>
+<circle cx="-230" cy="-2" r="1.3" fill="#FFAA61" opacity="0.74"/>
+<circle cx="-200" cy="-71" r="1.3" fill="#FFAA61" opacity="0.74"/>
+<circle cx="186" cy="-110" r="1.6" fill="#FFAA61" opacity="0.74"/>
+<circle cx="202" cy="-62" r="1.4" fill="#FFAA61" opacity="0.74"/>
+<g transform="rotate(0)">
+<path d="M-56 71 -56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-42 71 -42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-28 71 -28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-14 71 -14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M0 71 0 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M14 71 14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M28 71 28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M42 71 42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M56 71 56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+</g>
+<g transform="rotate(90)">
+<path d="M-56 71 -56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-42 71 -42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-28 71 -28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-14 71 -14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M0 71 0 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M14 71 14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M28 71 28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M42 71 42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M56 71 56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+</g>
+<g transform="rotate(180)">
+<path d="M-56 71 -56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-42 71 -42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-28 71 -28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-14 71 -14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M0 71 0 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M14 71 14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M28 71 28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M42 71 42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M56 71 56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+</g>
+<g transform="rotate(270)">
+<path d="M-56 71 -56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-42 71 -42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-28 71 -28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M-14 71 -14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M0 71 0 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M14 71 14 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M28 71 28 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M42 71 42 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+<path d="M56 71 56 91" fill="none" stroke="#FFAA61" stroke-width="5"/>
+</g>
+<rect x="-70" y="-70" width="140" height="140" fill="#131d3a" stroke="#FFAA61" stroke-width="4" rx="9"/>
+<rect x="-48" y="-48" width="96" height="96" fill="#ED6059" stroke="#FFAA61" stroke-width="2"/>
+<path d="M-33 20 -12-20H0L-21 20ZM-15 20 6-20H18L-3 20ZM3 20 24-20H36L15 20Z" fill="#fff"/>
+</g>
+<rect x="0" y="0" width="10" height="252" fill="#FFAA61"/>
+<text x="69" y="75" fill="#FFAA61" font-family="Consolas,monospace" font-size="27" letter-spacing="2.3" font-weight="700" xml:space="preserve">ITMO   /   04   /   SYSTEMS &amp; SOFTWARE</text>
+<text x="65" y="178" fill="#f8faff" font-family="Arial,Helvetica,sans-serif" font-size="78" letter-spacing="-0.7" font-weight="700" >Computer Architecture</text>
+</svg>

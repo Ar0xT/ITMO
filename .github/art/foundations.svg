@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="252" viewBox="0 0 1680 252" id="still" role="img" aria-labelledby="name desc">
+<title id="name">Fundamentals of Professional Activity</title><desc id="desc">ITMO · Course 05</desc>
+<defs>
+<linearGradient id="sky">
+<stop offset="0" stop-color="#050e23"/>
+<stop offset="0.5" stop-color="#0e1e44"/>
+<stop offset="1" stop-color="#171637"/>
+</linearGradient>
+<radialGradient id="lamp">
+<stop offset="0" stop-color="#7959EE" stop-opacity=".53"/>
+<stop offset="1" stop-color="#7959EE" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wire">
+<stop offset="0" stop-color="#7959EE" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#C9AAFF"/>
+<stop offset="1" stop-color="#7959EE" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#93b7f2" opacity=".21"/></pattern>
+</defs>
+<rect x="0" y="0" width="1680" height="252" fill="url(#sky)"/>
+<rect x="0" y="0" width="1680" height="252" fill="url(#grid)"/>
+<ellipse cx="1400" cy="126" rx="437" ry="300" fill="url(#lamp)"/>
+<g transform="translate(1396 126)">
+<circle cx="0" cy="0" r="125" fill="none" stroke="#C9AAFF" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="168" fill="none" stroke="#C9AAFF" stroke-width="1.4" opacity="0.28" stroke-dasharray="3 8"/>
+<circle cx="0" cy="0" r="218" fill="none" stroke="#C9AAFF" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="285" fill="none" stroke="#C9AAFF" stroke-width="1.4" opacity="0.28"/>
+<g transform="translate(267 -7)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#C9AAFF"/>
+</g>
+<circle cx="332" cy="-83" r="2.2" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="-305" cy="-9" r="1.3" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="227" cy="7" r="1.1" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="281" cy="113" r="1.2" fill="#C9AAFF" opacity="0.74"/>
+<g transform="translate(292 21)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#C9AAFF"/>
+</g>
+<circle cx="-170" cy="-80" r="1.4" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="272" cy="8" r="1.6" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="-267" cy="31" r="1.4" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="217" cy="-33" r="2.4" fill="#C9AAFF" opacity="0.74"/>
+<g transform="translate(306 64)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#C9AAFF"/>
+</g>
+<circle cx="-179" cy="-13" r="1.2" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="-212" cy="-116" r="2" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="-177" cy="-104" r="1.8" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="317" cy="-78" r="2.2" fill="#C9AAFF" opacity="0.74"/>
+<g transform="translate(-306 -5)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#C9AAFF"/>
+</g>
+<circle cx="-214" cy="-88" r="2.3" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="-264" cy="-91" r="1.9" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="221" cy="-74" r="2.4" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="-327" cy="63" r="1.6" fill="#C9AAFF" opacity="0.74"/>
+<g transform="translate(274 87)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#C9AAFF"/>
+</g>
+<circle cx="-260" cy="19" r="1.3" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="282" cy="-17" r="1.9" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="333" cy="47" r="1.5" fill="#C9AAFF" opacity="0.74"/>
+<circle cx="327" cy="-15" r="2.1" fill="#C9AAFF" opacity="0.74"/>
+<path d="M-113 -35H-31L0-10L31-35H113L60 29H-60Z" fill="#241e48" stroke="#C9AAFF" stroke-width="4"/>
+<path d="M-77 -35 -77 -71" fill="none" stroke="#C9AAFF" stroke-width="3"/>
+<circle cx="-77" cy="-71" r="9" fill="#0c1932" stroke="#C9AAFF" stroke-width="2"/>
+<circle cx="-77" cy="-71" r="3.2" fill="#ffffff"/>
+<path d="M77 -35 77 -71" fill="none" stroke="#C9AAFF" stroke-width="3"/>
+<circle cx="77" cy="-71" r="9" fill="#0c1932" stroke="#C9AAFF" stroke-width="2"/>
+<circle cx="77" cy="-71" r="3.2" fill="#ffffff"/>
+<path d="M0 29 0 72 151 72 151 -71 103 -71" fill="none" stroke="#C9AAFF" stroke-width="3"/>
+<circle cx="103" cy="-71" r="9" fill="#0c1932" stroke="#C9AAFF" stroke-width="2"/>
+<circle cx="103" cy="-71" r="3.2" fill="#ffffff"/>
+<circle cx="0" cy="72" r="9" fill="#0c1932" stroke="#C9AAFF" stroke-width="2"/>
+<circle cx="0" cy="72" r="3.2" fill="#ffffff"/>
+<text x="0" y="15" fill="#fff" font-family="Consolas,monospace" font-size="27" letter-spacing="2" font-weight="700" text-anchor="middle">ALU</text>
+</g>
+<rect x="0" y="0" width="10" height="252" fill="#C9AAFF"/>
+<text x="69" y="75" fill="#C9AAFF" font-family="Consolas,monospace" font-size="27" letter-spacing="2.3" font-weight="700" xml:space="preserve">ITMO   /   05   /   SYSTEMS &amp; SOFTWARE</text>
+<text x="65" y="178" fill="#f8faff" font-family="Arial,Helvetica,sans-serif" font-size="53" letter-spacing="-0.7" font-weight="700" >Fundamentals of Professional Activity</text>
+</svg>

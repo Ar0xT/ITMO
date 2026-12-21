@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="252" viewBox="0 0 1680 252" id="still" role="img" aria-labelledby="name desc">
+<title id="name">Web Programming</title><desc id="desc">ITMO · Course 02</desc>
+<defs>
+<linearGradient id="sky">
+<stop offset="0" stop-color="#050e23"/>
+<stop offset="0.5" stop-color="#0e1e44"/>
+<stop offset="1" stop-color="#171637"/>
+</linearGradient>
+<radialGradient id="lamp">
+<stop offset="0" stop-color="#F25589" stop-opacity=".53"/>
+<stop offset="1" stop-color="#F25589" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wire">
+<stop offset="0" stop-color="#F25589" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#FFBD82"/>
+<stop offset="1" stop-color="#F25589" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#93b7f2" opacity=".21"/></pattern>
+</defs>
+<rect x="0" y="0" width="1680" height="252" fill="url(#sky)"/>
+<rect x="0" y="0" width="1680" height="252" fill="url(#grid)"/>
+<ellipse cx="1400" cy="126" rx="437" ry="300" fill="url(#lamp)"/>
+<g transform="translate(1396 126)">
+<circle cx="0" cy="0" r="125" fill="none" stroke="#FFBD82" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="168" fill="none" stroke="#FFBD82" stroke-width="1.4" opacity="0.28" stroke-dasharray="3 8"/>
+<circle cx="0" cy="0" r="218" fill="none" stroke="#FFBD82" stroke-width="1.4" opacity="0.28"/>
+<circle cx="0" cy="0" r="285" fill="none" stroke="#FFBD82" stroke-width="1.4" opacity="0.28"/>
+<g transform="translate(-243 -100)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFBD82"/>
+</g>
+<circle cx="254" cy="41" r="2.3" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-238" cy="52" r="1.4" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-244" cy="70" r="1.1" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-306" cy="-11" r="2" fill="#FFBD82" opacity="0.74"/>
+<g transform="translate(171 76)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFBD82"/>
+</g>
+<circle cx="-210" cy="28" r="1.3" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-272" cy="55" r="1" fill="#FFBD82" opacity="0.74"/>
+<circle cx="340" cy="-26" r="1.2" fill="#FFBD82" opacity="0.74"/>
+<circle cx="184" cy="-75" r="1.1" fill="#FFBD82" opacity="0.74"/>
+<g transform="translate(337 -98)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFBD82"/>
+</g>
+<circle cx="328" cy="46" r="1.2" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-253" cy="-107" r="1.7" fill="#FFBD82" opacity="0.74"/>
+<circle cx="311" cy="113" r="2.4" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-190" cy="-85" r="1.7" fill="#FFBD82" opacity="0.74"/>
+<g transform="translate(322 97)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFBD82"/>
+</g>
+<circle cx="336" cy="95" r="1.8" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-340" cy="30" r="1.6" fill="#FFBD82" opacity="0.74"/>
+<circle cx="241" cy="-85" r="2.5" fill="#FFBD82" opacity="0.74"/>
+<circle cx="242" cy="-29" r="2" fill="#FFBD82" opacity="0.74"/>
+<g transform="translate(-322 60)">
+<path d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#FFBD82"/>
+</g>
+<circle cx="331" cy="0" r="2.3" fill="#FFBD82" opacity="0.74"/>
+<circle cx="245" cy="-104" r="1.2" fill="#FFBD82" opacity="0.74"/>
+<circle cx="190" cy="-68" r="2.2" fill="#FFBD82" opacity="0.74"/>
+<circle cx="-210" cy="-31" r="1.3" fill="#FFBD82" opacity="0.74"/>
+<path d="M0 0H82V-82H0ZM0 0H41A41 41 0 0 1 0 41ZM0 0V-82L-41 0Z" fill="#F25589" stroke="#FFBD82" stroke-width="3"/>
+<path d="M-144 0H144M0-100V100" fill="none" stroke="#f8fcff" stroke-width="2.4"/>
+<path d="M-120 -5v10M-5 -84h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M-100 -5v10M-5 -70h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M-80 -5v10M-5 -56h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M-60 -5v10M-5 -42h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M-40 -5v10M-5 -28h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M-20 -5v10M-5 -14h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M0 -5v10M-5 0h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M20 -5v10M-5 14h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M40 -5v10M-5 28h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M60 -5v10M-5 42h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M80 -5v10M-5 56h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M100 -5v10M-5 70h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<path d="M120 -5v10M-5 84h10" fill="none" stroke="#f8fcff" stroke-width="2.1"/>
+<circle cx="62" cy="-49" r="9" fill="#0c1932" stroke="#FFBD82" stroke-width="2"/>
+<circle cx="62" cy="-49" r="3.2" fill="#ffffff"/>
+<circle cx="-63" cy="36" r="9" fill="#0c1932" stroke="#FFBD82" stroke-width="2"/>
+<circle cx="-63" cy="36" r="3.2" fill="#ffffff"/>
+<circle cx="-14" cy="-28" r="9" fill="#0c1932" stroke="#FFBD82" stroke-width="2"/>
+<circle cx="-14" cy="-28" r="3.2" fill="#ffffff"/>
+</g>
+<rect x="0" y="0" width="10" height="252" fill="#FFBD82"/>
+<text x="69" y="75" fill="#FFBD82" font-family="Consolas,monospace" font-size="27" letter-spacing="2.3" font-weight="700" xml:space="preserve">ITMO   /   02   /   SYSTEMS &amp; SOFTWARE</text>
+<text x="65" y="178" fill="#f8faff" font-family="Arial,Helvetica,sans-serif" font-size="78" letter-spacing="-0.7" font-weight="700" >Web Programming</text>
+</svg>

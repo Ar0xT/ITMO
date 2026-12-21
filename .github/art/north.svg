@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="88" height="88" viewBox="0 0 88 88" id="still" role="img" aria-labelledby="name desc">
+<title id="name">ITMO</title><desc id="desc">Archive symbol</desc>
+<ellipse cx="44" cy="44" rx="41" ry="14" fill="none" stroke="#699fea" stroke-width="3" transform="rotate(-32 44 44)"/>
+<path d="M44 3 Q46 39 85 44Q46 48 44 85Q41 48 3 44Q41 39 44 3" fill="#638cff"/>
+<circle cx="44" cy="44" r="7" fill="#90f4ff"/>
+</svg>
