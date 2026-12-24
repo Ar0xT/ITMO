@@ -1,34 +1,20 @@
-<img src="../../../.github/art/north.svg" width="18" alt=""> [ITMO](../../../) &nbsp; / &nbsp; [Programming](../../) &nbsp; / &nbsp; **Lab 8**
+# Lab 8: music band manager with JavaFX
 
-# Music Band Manager · Desktop
+Lab 7 with a desktop interface. The bands are shown in a table and drawn on a canvas by their coordinates. The client asks the server for changes every three seconds, so edits from other users show up on their own.
 
-`Java 25` &nbsp; `JavaFX 21.0.6` &nbsp; `FXML` &nbsp; `PostgreSQL` &nbsp; `TCP`
+You need JDK 25, Maven and PostgreSQL.
 
-The same bands appear as rows in a table and as marks on a canvas. Open two clients, edit a band in one and watch the other refresh.
+1. Create an empty database and run [schema.sql](schema.sql) on it.
+2. Set `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` for the server.
+3. Build everything and start the server:
 
-## How the views stay in sync
+   ```sh
+   mvn package
+   java -jar server/target/server-1.0-SNAPSHOT-shaded.jar 5000
+   ```
 
-[SyncService](client/src/main/java/client/javafx/sync/SyncService.java) polls every three seconds. Compare the change tracking in [AppState](client/src/main/java/client/ui/AppState.java) with the rendering in [BandTableView](client/src/main/java/client/javafx/components/BandTableView.java) and [VisualizationCanvas](client/src/main/java/client/javafx/components/VisualizationCanvas.java).
+4. Start the client in another terminal:
 
-[Client guide](client/) · [Shared protocol](common/src/main/java/common/network/) · [Server](server/src/main/java/server/app/) · [Database schema](schema.sql)
-
-### Run locally
-
-Use JDK 25 and Maven from the lab root. Create an empty PostgreSQL database for this lab, then apply [schema.sql](schema.sql) to it once. The server reads `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` from its environment. Set them for that database before launch.
-
-```sh
-mvn package
-java -jar server/target/server-1.0-SNAPSHOT-shaded.jar 5000
-```
-
-Start the desktop client in a second terminal from the same directory.
-
-```sh
-java -jar client/target/client-1.0-SNAPSHOT.jar localhost 5000
-```
-
-The server JAR with `-shaded` in its name bundles the JDBC driver. The [database configuration](server/src/main/java/server/utilities/db/DbConfig.java) and the [schema](schema.sql) are the first places to check if startup fails.
-
----
-
-[← Lab 7](../Lab7/) &nbsp; · &nbsp; [Course index](../../)
+   ```sh
+   java -jar client/target/client-1.0-SNAPSHOT.jar localhost 5000
+   ```

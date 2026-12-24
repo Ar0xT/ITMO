@@ -1,15 +1,11 @@
-Task 2 | Turn the binary schedule into HCL
-=========================================
+Task 2: binary to HCL
 
-Start in task2. This directory already contains a binary schedule. To try
-your own Task 1 output, place a copy here under the same name.
+Reads schedule_503266_v82.bin, in the format from task 1, and writes
+schedule_503266_v82.hcl.
+
+Run it from this folder:
 
     javac -encoding UTF-8 -sourcepath src -d out src/lab4hcl/MainHcl.java
     java -cp out lab4hcl.MainHcl
 
-Input    schedule_503266_v82.bin
-Output   schedule_503266_v82.hcl
-
-The program replaces the output file and prints a preview. Compare one
-event with the original TOML. For the nesting rules, read
-src/lab4hcl/serializer/HclSerializer.java.
+This overwrites the .hcl file.

@@ -1,22 +1,7 @@
-<img src="../../../.github/art/north.svg" width="18" alt=""> [ITMO](../../../) &nbsp; / &nbsp; [Fundamentals of Professional Activity](../../) &nbsp; / &nbsp; **Lab 7**
+# Lab 7: microcode
 
-# Implement MADD in microcode
+Variant 8318.
 
-`BCOMP` &nbsp; `Microprogramming` &nbsp; `NZVC` &nbsp; `Variant 8318`
+Adds a new instruction, MADD, to BCOMP. It adds the accumulator to a value in memory and writes the sum back to memory. In the test, 1 in the accumulator and 2 in memory give 3 in memory.
 
-[Open the microprogram and register trace](Lab7.docx)
-
-The test case starts with `AC = 0x0001` and `MEM[0x02D1] = 0x0002`. Follow the instruction `0x92D1` through the microprogram.
-
-| Microaddress | Action |
-| :--- | :--- |
-| `3D` | Test bit 12 of the command register and select the new path. |
-| `E0` | Add AC and DR, store the sum in DR and update NZVC. |
-| `E1` | Write DR to the memory address in AR. |
-| `E2` | Jump to the interrupt sequence at `C4`. |
-
-The expected memory result is `0x0003`. Compare that destination with the register write in the [M68K example](../../../Computer%20architecture/scheme/).
-
----
-
-[← Lab 6](../Lab6/) &nbsp; · &nbsp; [Course index](../../)
+The microprogram and the trace are in the [report](Lab7.docx).

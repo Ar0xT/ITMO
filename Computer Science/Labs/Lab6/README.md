@@ -1,15 +1,10 @@
-<img src="../../../.github/art/north.svg" width="18" alt=""> [ITMO](../../../) &nbsp; / &nbsp; [Computer Science](../../) &nbsp; / &nbsp; **Lab 6**
+# Lab 6: LaTeX
 
-# Typeset a journal page and a score
+- [Main task](MandatoryTask/kvant.tex): a journal page in two columns
+- [Extra task 1](AdditionalTasks/Additional1/): a title page and an article
+- [Extra task 2](AdditionalTasks/Additional2/greatbritain.tex): sheet music
+- [Report](Lab6_IKT.docx)
 
-`LaTeX` &nbsp; `paracol` &nbsp; `MusiXTeX`
+`main.tex` in the extra task 1 folder joins the title page, the main task and the sheet music into one document. Before you build it, copy `kvant.tex` and `greatbritain.tex` into that folder.
 
-[Report](Lab6_IKT.docx) · [Journal page](MandatoryTask/kvant.tex) · [Additional layout](AdditionalTasks/Additional1/lab6.tex) · [Music](AdditionalTasks/Additional2/greatbritain.tex)
-
-Start with `kvant.tex` for column layout and Cyrillic typesetting. Compare the [title page](AdditionalTasks/Additional1/titlepage.tex) with the main article. The musical example switches to a treble clef and a 3/4 meter.
-
-The [combined driver](AdditionalTasks/Additional1/main.tex) expects local subfiles. Its `kvant` and `greatbritain` references point to sources stored in separate directories here. Use a scratch copy if you assemble all three parts.
-
----
-
-[← Lab 5](../Lab5/) &nbsp; · &nbsp; [Course index](../../)
+The article, `lab6.tex`, uses two pictures that aren't in the repo, `tea1.jpg` and `tea2.jpg`.

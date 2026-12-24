@@ -1,32 +1,25 @@
-<img src="../../.github/art/north.svg" width="18" alt=""> [ITMO](../../) &nbsp; / &nbsp; [Web Programming](../) &nbsp; / &nbsp; **Lab 2 · 228**
+# Lab 2: point check with FastCGI
 
-# From a form to a FastCGI process
+The page sends the point to a Java FastCGI program running behind Apache and gets the result back as JSON.
 
-`Java 17` &nbsp; `BigDecimal` &nbsp; `FastCGI` &nbsp; `Apache HTTP Server` &nbsp; `Fetch API`
+- `lab2-frontend`: the page
+- `lab2-backend`: the Java program
+- `fcgi`: the FastCGI library classes
+- `httpd.conf`: the Apache config
 
-The [frontend](lab2-frontend/script.js) sends a GET request to `/fcgi-bin/server.jar`. Apache forwards it to the Java process. The response comes back as JSON.
-
-## Trace a boundary hit
-
-Use `?x=-0.5&y=-1&r=2`. The sloped edge of the triangle is `y = −2x − R`, so the point should be accepted.
-
-1. [QueryParser](lab2-backend/src/main/java/ru/ifmo/se/lab2/QueryParser.java) extracts query parameters.
-2. [Validator](lab2-backend/src/main/java/ru/ifmo/se/lab2/Validator.java) checks the allowed X and R values and the open interval `−3 < y < 3`.
-3. [AreaChecker](lab2-backend/src/main/java/ru/ifmo/se/lab2/AreaChecker.java) uses decimal comparisons. [Json](lab2-backend/src/main/java/ru/ifmo/se/lab2/Json.java) prepares the response.
-
-## Build the backend
-
-The [POM](lab2-backend/pom.xml) expects `com.fastcgi:fastcgi-lib:1.0`. If Maven cannot resolve it, package the supplied [FastCGI classes](fcgi/com/fastcgi/) and install the JAR in your local Maven repository from this directory.
+To build the backend, you need JDK 17 and Maven. If Maven can't find `fastcgi-lib`, install it from the `fcgi` folder first:
 
 ```sh
 jar --create --file fastcgi-lib.jar -C fcgi com
 mvn install:install-file -Dfile=fastcgi-lib.jar -DgroupId=com.fastcgi -DartifactId=fastcgi-lib -Dversion=1.0 -Dpackaging=jar
 ```
 
-Run `mvn -f lab2-backend/pom.xml package` to produce `lab2-backend/target/server.jar`. Match the paths and listener port in [httpd.conf](httpd.conf) to your own environment. The frontend needs the HTTP route above.
+Then build it:
 
-[PDF report](../docs/report-lab2.pdf) · [Word report](../docs/report.docx)
+```sh
+mvn -f lab2-backend/pom.xml package
+```
 
----
+This creates `lab2-backend/target/server.jar`. Change the paths and the port in `httpd.conf` to match your setup.
 
-[← Lab 1](../Lab1/) · [Web Programming](../) · [Lab 3 →](../Lab3/)
+Report: [PDF](../docs/report-lab2.pdf), [Word](../docs/report.docx)

@@ -1,13 +1,8 @@
-<img src="../../../.github/art/north.svg" width="18" alt=""> [ITMO](../../../) &nbsp; / &nbsp; [Programming](../../) &nbsp; / &nbsp; **Practice**
+# Practice: polymorphism
 
-# Polymorphism in four files
+`Cat` and `Dog` extend `Animal` and override `makeSound()`. `Main` puts one of each in an `Animal[]` and calls `makeSound()` on both.
 
-`Java`
-
-[Main](Main.java) is the entry point. Compare [Animal](Animal.java) with [Cat](Cat.java) and [Dog](Dog.java).
-
-Both entries live in an `Animal[]`. Predict which `makeSound()` implementation runs for each one and what `Animal.count` prints at the end.
-
----
-
-[↑ Programming](../../) &nbsp; · &nbsp; [All courses](../../../)
+```sh
+javac *.java
+java Main
+```

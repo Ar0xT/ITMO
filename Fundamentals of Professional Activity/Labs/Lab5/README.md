@@ -1,21 +1,11 @@
-<img src="../../../.github/art/north.svg" width="18" alt=""> [ITMO](../../../) &nbsp; / &nbsp; [Fundamentals of Professional Activity](../../) &nbsp; / &nbsp; **Lab 5**
+# Lab 5: input and output
 
-# Move characters through device ports
+Variant 2484.
 
-`BCOMP` &nbsp; `Assembly` &nbsp; `KOI-8` &nbsp; `Variant 2484`
+The program prints a four-character message. It waits until the device is ready before it sends each character, and stops at a zero byte.
 
-The program sends a four-character message packed into memory words. It waits for the output device to become ready and stops at a null byte.
-
-## Follow one word
-
-Use [the program](program.txt) and [the trace](tracing.csv) together. Locate the pointer increment, identify which byte is sent first and check when the program tests for the terminator.
-
-| Material | Purpose |
-| :--- | :--- |
-| [Report](report.docx) | Character encodings, listing and trace |
-| [Additional assembly](dop.asm) | Keypad input and display logic |
-| [Quick reference](CHEAT_SHEET.md) | Device ports, key codes, masks and output encoding |
-
----
-
-[← Lab 4](../Lab4/) &nbsp; · &nbsp; [Course index](../../) &nbsp; · &nbsp; [Lab 6 →](../Lab6/)
+- [Report](report.docx)
+- [Program](program.txt)
+- [Trace](tracing.csv)
+- [Extra task](dop.asm): a calculator that uses the keypad and the display
+- [My notes on BCOMP devices](CHEAT_SHEET.md)

@@ -1,17 +1,7 @@
-<img src="../../.github/art/north.svg" width="18" alt=""> [ITMO](../../) &nbsp; / &nbsp; [Web Programming](../) &nbsp; / &nbsp; **Reports**
+# Reports
 
-# Web Programming reports
-
-`PDF` &nbsp; `DOCX`
-
-The second report lives here, while the other two sit alongside their implementations.
-
-| Guide | PDF | Editable report |
-| :--- | :--- | :--- |
-| [Lab 1 · Browser](../Lab1/) | [Read](../Lab1/report.pdf) | [Word](../Lab1/report.docx) |
-| [Lab 2 · FastCGI](../Lab2/) | [Read](report-lab2.pdf) | [Word](report.docx) |
-| [Lab 3 · Servlets](../Lab3/) | [Read](../Lab3/docs/report.pdf) | [Word](../Lab3/docs/report.docx) |
-
----
-
-[↑ Web Programming](../) &nbsp; · &nbsp; [All courses](../../)
+| Lab | PDF | Word |
+| --- | --- | --- |
+| [1](../Lab1/) | [report.pdf](../Lab1/report.pdf) | [report.docx](../Lab1/report.docx) |
+| [2](../Lab2/) | [report-lab2.pdf](report-lab2.pdf) | [report.docx](report.docx) |
+| [3](../Lab3/) | [report.pdf](../Lab3/docs/report.pdf) | [report.docx](../Lab3/docs/report.docx) |

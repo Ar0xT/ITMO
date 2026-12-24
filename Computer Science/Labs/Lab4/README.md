@@ -1,29 +1,21 @@
-<img src="../../../.github/art/north.svg" width="18" alt=""> [ITMO](../../../) &nbsp; / &nbsp; [Computer Science](../../) &nbsp; / &nbsp; **Lab 4**
+# Lab 4: timetable in different formats
 
-# Serialize a weekly schedule
+Variant 82.
 
-`Python 3` &nbsp; `struct` &nbsp; `TOML` &nbsp; `HCL` &nbsp; `XML` &nbsp; `Variant 82`
+Python scripts that read a class timetable from TOML and convert it to a binary file, HCL and XML. The main task parses the TOML by hand.
 
-[Schedule](schedule_503266_v82.toml) · [Binary data](schedule_503266_v82.bin) · [HCL](schedule_503266_v82.hcl) · [XML](schedule_503266_v82.xml) · [Report](report/Lab4_IKT.docx)
+| Script | What it does |
+| --- | --- |
+| [task1_required.py](task1_required.py) | TOML to binary and back |
+| [task2_additional1.py](task2_additional1.py) | Writes HCL |
+| [task3_additional2.py](task3_additional2.py) | Formats the Excel file from [Lab 5](../Lab5/) |
+| [task4_additional3.py](task4_additional3.py) | Writes XML |
+| [task5_additional4.py](task5_additional4.py) | Times 100 runs |
 
-## Reproduce the conversion
+Run them from this folder, for example `python task1_required.py`. They overwrite the files they generate.
 
-Run these in a working copy of the lab directory. The scripts use fixed filenames and overwrite the generated files.
+`task3_additional2.py` needs the `openpyxl` package and a copy of `Lab5.xlsx` in this folder.
 
-```sh
-python task1_required.py
-python task2_additional1.py
-python task4_additional3.py
-```
+In the timing test, a library parser was 5.6 times faster than the hand-written one ([results](performance_comparison.txt)).
 
-The [reader and writer](task1_required.py) store byte lengths alongside variable-length text. Compare the restored Tuesday and Thursday classes with the [HCL serializer](task2_additional1.py) and [XML serializer](task4_additional3.py).
-
-## Read the timing results
-
-[Task 5](task5_additional4.py) repeats the conversion 100 times. The [pipeline timing](performance_results.txt) and the [parser comparison](performance_comparison.txt) measure different operations. Use the latter to compare parsers.
-
-The [third script](task3_additional2.py) formats an Excel workbook. Its input belongs to [Lab 5](../Lab5/).
-
----
-
-[← Lab 3](../Lab3.md) &nbsp; · &nbsp; [Course index](../../) &nbsp; · &nbsp; [Lab 4 · Java →](../Lab4_Java_Attempt/)
+[Report](report/Lab4_IKT.docx)

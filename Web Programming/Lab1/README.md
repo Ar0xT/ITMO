@@ -1,19 +1,7 @@
-<img src="../../.github/art/north.svg" width="18" alt=""> [ITMO](../../) &nbsp; / &nbsp; [Web Programming](../) &nbsp; / &nbsp; **Lab 1 · 12710**
+# Lab 1: point check in the browser
 
-# The browser does the geometry
+One page with no backend. You enter X, Y and R, and the script checks the point and adds the result to a table. The graph shows the area for the chosen R. The results are kept in `localStorage`, so they're still there after a reload.
 
-`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `Canvas` &nbsp; `localStorage`
+To run it, open `index.html` in a browser. The check itself is `hasHit` in `script.js`.
 
-Open [index.html](index.html) locally in a browser. Choose X, enter Y and choose a radius. The script draws the point and appends the result to the table.
-
-## The boundary test
-
-At `R = 2`, the triangle in the lower left has the edge `y = −x − 1`. Try `(−0.5, −0.5)` and then `(−0.5, −1)`. The first point lies on the boundary and the second falls below it.
-
-[script.js](script.js) contains `hasHit`, the input checks and the `localStorage` history. Look for the key `results` when comparing two reloads.
-
-[Stylesheet](style.css) · [PDF report](report.pdf) · [Word report](report.docx)
-
----
-
-[↑ Web Programming](../) · [Lab 2 →](../Lab2/)
+Report: [PDF](report.pdf), [Word](report.docx)

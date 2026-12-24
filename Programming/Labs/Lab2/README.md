@@ -1,27 +1,16 @@
-<img src="../../../.github/art/north.svg" width="18" alt=""> [ITMO](../../../) &nbsp; / &nbsp; [Programming](../../) &nbsp; / &nbsp; **Lab 2**
+# Lab 2: Pokémon battle
 
-# A six-member battle
+Variant 465673.
 
-`Java` &nbsp; `ITMO battle library` &nbsp; `Variant 465673`
+Two teams of three Pokémon fight each other using the course library, `lib/Pokemon.jar`. Every Pokémon and every move is its own class.
 
-[Main.java](src/main/Main.java) puts three fighters on each side and starts a battle. The interesting part is how little the launcher knows about the moves.
-
-| Layer | Where to read |
-| :--- | :--- |
-| Team composition | [Battle setup](src/main/Main.java) |
-| Inherited stats and moves | [Normal types](src/pokemon/normal/) · [Water types](src/pokemon/water/) |
-| Effects | [Physical](src/moves/physical/) · [Special](src/moves/special/) · [Status](src/moves/status/) |
-| Class relationships | [Report and UML](report/lab2%20%D0%BE%D1%82%D1%87.docx) |
-
-## Run from this directory
+To run it from this folder:
 
 ```sh
 javac -encoding UTF-8 -cp lib/Pokemon.jar -d out -sourcepath src src/main/Main.java
 java -cp "out:lib/Pokemon.jar" main.Main
 ```
 
-On Windows use `"out;lib/Pokemon.jar"` for the runtime classpath. The [course library](lib/Pokemon.jar) is already present.
+On Windows, use `"out;lib/Pokemon.jar"` in the second command.
 
----
-
-[← Lab 1](../Lab1/) &nbsp; · &nbsp; [Course index](../../) &nbsp; · &nbsp; [Labs 3–4 →](../Lab3-4/)
+The class diagram is in the [report](report/lab2%20%D0%BE%D1%82%D1%87.docx).
