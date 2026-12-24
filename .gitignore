@@ -1,0 +1,7 @@
+# Build output
+target/
+out/
+__pycache__/
+
+# WildFly server used for Web Programming Lab 3
+wildfly-*/
